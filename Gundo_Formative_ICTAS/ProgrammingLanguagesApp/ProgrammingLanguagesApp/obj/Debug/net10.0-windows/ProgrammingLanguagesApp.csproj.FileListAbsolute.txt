@@ -1,0 +1,16 @@
+C:\Users\gundo\source\repos\ProgrammingLanguagesApp\ProgrammingLanguagesApp\bin\Debug\net10.0-windows\ProgrammingLanguagesApp.exe
+C:\Users\gundo\source\repos\ProgrammingLanguagesApp\ProgrammingLanguagesApp\bin\Debug\net10.0-windows\ProgrammingLanguagesApp.deps.json
+C:\Users\gundo\source\repos\ProgrammingLanguagesApp\ProgrammingLanguagesApp\bin\Debug\net10.0-windows\ProgrammingLanguagesApp.runtimeconfig.json
+C:\Users\gundo\source\repos\ProgrammingLanguagesApp\ProgrammingLanguagesApp\bin\Debug\net10.0-windows\ProgrammingLanguagesApp.dll
+C:\Users\gundo\source\repos\ProgrammingLanguagesApp\ProgrammingLanguagesApp\bin\Debug\net10.0-windows\ProgrammingLanguagesApp.pdb
+C:\Users\gundo\source\repos\ProgrammingLanguagesApp\ProgrammingLanguagesApp\obj\Debug\net10.0-windows\ProgrammingLanguagesApp.Form1.resources
+C:\Users\gundo\source\repos\ProgrammingLanguagesApp\ProgrammingLanguagesApp\obj\Debug\net10.0-windows\ProgrammingLanguagesApp.csproj.GenerateResource.cache
+C:\Users\gundo\source\repos\ProgrammingLanguagesApp\ProgrammingLanguagesApp\obj\Debug\net10.0-windows\ProgrammingLanguagesApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gundo\source\repos\ProgrammingLanguagesApp\ProgrammingLanguagesApp\obj\Debug\net10.0-windows\ProgrammingLanguagesApp.AssemblyInfoInputs.cache
+C:\Users\gundo\source\repos\ProgrammingLanguagesApp\ProgrammingLanguagesApp\obj\Debug\net10.0-windows\ProgrammingLanguagesApp.AssemblyInfo.cs
+C:\Users\gundo\source\repos\ProgrammingLanguagesApp\ProgrammingLanguagesApp\obj\Debug\net10.0-windows\ProgrammingLanguagesApp.csproj.CoreCompileInputs.cache
+C:\Users\gundo\source\repos\ProgrammingLanguagesApp\ProgrammingLanguagesApp\obj\Debug\net10.0-windows\ProgrammingLanguagesApp.dll
+C:\Users\gundo\source\repos\ProgrammingLanguagesApp\ProgrammingLanguagesApp\obj\Debug\net10.0-windows\refint\ProgrammingLanguagesApp.dll
+C:\Users\gundo\source\repos\ProgrammingLanguagesApp\ProgrammingLanguagesApp\obj\Debug\net10.0-windows\ProgrammingLanguagesApp.pdb
+C:\Users\gundo\source\repos\ProgrammingLanguagesApp\ProgrammingLanguagesApp\obj\Debug\net10.0-windows\ProgrammingLanguagesApp.genruntimeconfig.cache
+C:\Users\gundo\source\repos\ProgrammingLanguagesApp\ProgrammingLanguagesApp\obj\Debug\net10.0-windows\ref\ProgrammingLanguagesApp.dll

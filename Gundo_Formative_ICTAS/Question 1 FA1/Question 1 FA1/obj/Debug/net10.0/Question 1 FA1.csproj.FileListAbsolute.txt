@@ -1,0 +1,14 @@
+C:\Users\gundo\source\repos\Question 1 FA1\Question 1 FA1\bin\Debug\net10.0\Question 1 FA1.exe
+C:\Users\gundo\source\repos\Question 1 FA1\Question 1 FA1\bin\Debug\net10.0\Question 1 FA1.deps.json
+C:\Users\gundo\source\repos\Question 1 FA1\Question 1 FA1\bin\Debug\net10.0\Question 1 FA1.runtimeconfig.json
+C:\Users\gundo\source\repos\Question 1 FA1\Question 1 FA1\bin\Debug\net10.0\Question 1 FA1.dll
+C:\Users\gundo\source\repos\Question 1 FA1\Question 1 FA1\bin\Debug\net10.0\Question 1 FA1.pdb
+C:\Users\gundo\source\repos\Question 1 FA1\Question 1 FA1\obj\Debug\net10.0\Question 1 FA1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gundo\source\repos\Question 1 FA1\Question 1 FA1\obj\Debug\net10.0\Question 1 FA1.AssemblyInfoInputs.cache
+C:\Users\gundo\source\repos\Question 1 FA1\Question 1 FA1\obj\Debug\net10.0\Question 1 FA1.AssemblyInfo.cs
+C:\Users\gundo\source\repos\Question 1 FA1\Question 1 FA1\obj\Debug\net10.0\Question 1 FA1.csproj.CoreCompileInputs.cache
+C:\Users\gundo\source\repos\Question 1 FA1\Question 1 FA1\obj\Debug\net10.0\Question 1 FA1.dll
+C:\Users\gundo\source\repos\Question 1 FA1\Question 1 FA1\obj\Debug\net10.0\refint\Question 1 FA1.dll
+C:\Users\gundo\source\repos\Question 1 FA1\Question 1 FA1\obj\Debug\net10.0\Question 1 FA1.pdb
+C:\Users\gundo\source\repos\Question 1 FA1\Question 1 FA1\obj\Debug\net10.0\Question 1 FA1.genruntimeconfig.cache
+C:\Users\gundo\source\repos\Question 1 FA1\Question 1 FA1\obj\Debug\net10.0\ref\Question 1 FA1.dll

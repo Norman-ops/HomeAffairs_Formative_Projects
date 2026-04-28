@@ -1,0 +1,14 @@
+C:\Users\gundo\source\repos\Question 2 ATM\Question 2 ATM\bin\Debug\net10.0\Question 2 ATM.exe
+C:\Users\gundo\source\repos\Question 2 ATM\Question 2 ATM\bin\Debug\net10.0\Question 2 ATM.deps.json
+C:\Users\gundo\source\repos\Question 2 ATM\Question 2 ATM\bin\Debug\net10.0\Question 2 ATM.runtimeconfig.json
+C:\Users\gundo\source\repos\Question 2 ATM\Question 2 ATM\bin\Debug\net10.0\Question 2 ATM.dll
+C:\Users\gundo\source\repos\Question 2 ATM\Question 2 ATM\bin\Debug\net10.0\Question 2 ATM.pdb
+C:\Users\gundo\source\repos\Question 2 ATM\Question 2 ATM\obj\Debug\net10.0\Question 2 ATM.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gundo\source\repos\Question 2 ATM\Question 2 ATM\obj\Debug\net10.0\Question 2 ATM.AssemblyInfoInputs.cache
+C:\Users\gundo\source\repos\Question 2 ATM\Question 2 ATM\obj\Debug\net10.0\Question 2 ATM.AssemblyInfo.cs
+C:\Users\gundo\source\repos\Question 2 ATM\Question 2 ATM\obj\Debug\net10.0\Question 2 ATM.csproj.CoreCompileInputs.cache
+C:\Users\gundo\source\repos\Question 2 ATM\Question 2 ATM\obj\Debug\net10.0\Question 2 ATM.dll
+C:\Users\gundo\source\repos\Question 2 ATM\Question 2 ATM\obj\Debug\net10.0\refint\Question 2 ATM.dll
+C:\Users\gundo\source\repos\Question 2 ATM\Question 2 ATM\obj\Debug\net10.0\Question 2 ATM.pdb
+C:\Users\gundo\source\repos\Question 2 ATM\Question 2 ATM\obj\Debug\net10.0\Question 2 ATM.genruntimeconfig.cache
+C:\Users\gundo\source\repos\Question 2 ATM\Question 2 ATM\obj\Debug\net10.0\ref\Question 2 ATM.dll
